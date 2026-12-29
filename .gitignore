@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Temporary files, intermediate render caches & logs
+*.log
+*.tmp
+tmp/
+temp/
+build/
+build_v2/
+
+# Raw stock clips, audio files & archives (keep repo lightweight and license-compliant)
+footage/clips/
+footage/raw/
+footage/v2_raw/
+audio/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.zip
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp4
+
+# Explicitly track the final GitHub-optimized playable music video (<95 MB)
+!output/into_the_light_final.mp4

@@ -1,0 +1,13 @@
+[project]
+name = "into-the-light"
+version = "0.1.0"
+description = "Into the Light — Psychological Recovery (L10 Beat-Synced Music Video)"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "librosa>=1.1.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "soundfile>=0.14.0",
+]
