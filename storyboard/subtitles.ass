@@ -1,0 +1,38 @@
+[Script Info]
+Title: Into the Light — Psychological Recovery (L10 Beat-Synced Music Video)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: OpeningTitle,Segoe UI,90,&H00E1F5FF,&H00FFFFFF,&H70101828,&H90000000,0,0,0,0,100,100,10,0,1,1.6,3.0,5,80,80,0,1
+Style: OpeningSub,Segoe UI,28,&H007DC9F2,&H00FFFFFF,&H80101828,&H90000000,0,0,0,0,100,100,6,0,1,1.2,2.0,5,80,80,0,1
+Style: ClosingTitle,Segoe UI,76,&H00E1F5FF,&H00FFFFFF,&H70101828,&H90000000,0,0,0,0,100,100,10,0,1,1.5,2.5,5,80,80,0,1
+Style: ClosingCredit,Segoe UI,24,&H00B7D5E8,&H00FFFFFF,&H80101828,&H90000000,0,0,0,0,100,100,3,0,1,1.0,1.8,5,80,80,0,1
+Style: Lyric,Segoe UI,46,&H00FCFAF8,&H00FFFFFF,&H600B1020,&H90000000,0,0,0,0,100,100,1.5,0,1,2.0,2.5,2,120,120,76,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:08.50,0:00:11.85,OpeningTitle,,0,0,0,,{\an5\pos(960,505)\fad(750,650)\fsp8\t(0,3200,\fsp20)}INTO THE LIGHT
+Dialogue: 2,0:00:09.15,0:00:11.75,OpeningSub,,0,0,0,,{\an5\pos(960,590)\fad(650,550)\fsp5\t(0,2500,\fsp9)}A SHORT FILM ABOUT HEALING & HOPE
+Dialogue: 1,0:00:12.80,0:00:16.30,Lyric,,0,0,0,,{\fad(220,220)}Lost inside a silent night
+Dialogue: 1,0:00:20.80,0:00:25.20,Lyric,,0,0,0,,{\fad(220,220)}Searching for a spark of light
+Dialogue: 1,0:00:28.80,0:00:33.00,Lyric,,0,0,0,,{\fad(220,220)}Carrying the weight of yesterday
+Dialogue: 1,0:00:34.80,0:00:40.00,Lyric,,0,0,0,,{\fad(220,220)}Wondering if the pain will fade away
+Dialogue: 1,0:00:42.80,0:00:46.30,Lyric,,0,0,0,,{\fad(220,220)}With every breath I find my way
+Dialogue: 1,0:00:46.80,0:00:50.00,Lyric,,0,0,0,,{\fad(220,220)}Through the darkness, through the rain
+Dialogue: 1,0:00:50.80,0:00:54.00,Lyric,,0,0,0,,{\fad(220,220)}Something deep inside of me
+Dialogue: 1,0:00:54.80,0:00:59.20,Lyric,,0,0,0,,{\fad(220,220)}Whispers who I still could be
+Dialogue: 1,0:00:59.40,0:01:04.10,Lyric,,0,0,0,,{\fad(220,220)}I rise, I rise into the light
+Dialogue: 1,0:01:04.80,0:01:08.00,Lyric,,0,0,0,,{\fad(220,220)}Breaking through the longest night
+Dialogue: 1,0:01:08.80,0:01:12.30,Lyric,,0,0,0,,{\fad(220,220)}Every heartbeat sets me free
+Dialogue: 1,0:01:12.80,0:01:16.00,Lyric,,0,0,0,,{\fad(220,220)}Becoming who I'm meant to—
+Dialogue: 1,0:01:16.40,0:01:20.20,Lyric,,0,0,0,,{\fad(220,220)}With open arms and fearless eyes
+Dialogue: 1,0:01:20.50,0:01:25.60,Lyric,,0,0,0,,{\fad(220,220)}I spread my wings beneath the sky
+Dialogue: 1,0:01:46.90,0:01:50.20,Lyric,,0,0,0,,{\fad(220,220)}And when the darkness comes again
+Dialogue: 1,0:01:50.70,0:01:54.70,Lyric,,0,0,0,,{\fad(220,220)}I'll find the light I hold within
+Dialogue: 2,0:01:55.20,0:01:59.50,ClosingTitle,,0,0,0,,{\an5\pos(960,495)\fad(850,1000)\fsp10\t(0,3800,\fsp18)}INTO THE LIGHT
+Dialogue: 2,0:01:55.80,0:01:59.40,ClosingCredit,,0,0,0,,{\an5\pos(960,575)\fad(750,950)}L10 Beat-Synced Music Video  •  Music: Tunolo AI  •  Footage: Mixkit Free License
